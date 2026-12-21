@@ -1,0 +1,12 @@
+{
+  "protenix_input_file": "../XAI/Protenix.csv",
+  "protenix_tool": "https://protenix-server.com",
+  "protenix_models_per_sequence": 5,
+  "protenix_output_dir": "../structure",
+  "rosetta_input_dir": "../structure",
+  "rosetta_script": "../rosetta/run_rosetta_03.sh",
+  "rosetta_nstruct_per_model": 20,
+  "rosetta_score_file": "../Dataset/rosetta.csv",
+  "final_top10_file": "../rosetta/exh.csv",
+  "final_top5_file": "../rosetta/exp.csv"
+}

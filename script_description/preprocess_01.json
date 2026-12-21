@@ -1,0 +1,6 @@
+{
+  "source_dataset": "../preprocess/gkmsvm/H3_minOv2_summits250_consensusPeaks.bed",
+  "script": "../preprocess/gkmsvm/preprocess.R",
+  "final_output_file": "../preprocess/gkmsvm/all.csv",
+  "observed_rows": 22095
+}
