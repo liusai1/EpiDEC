@@ -34,7 +34,7 @@ while read -r id; do
     --end-to-end --very-sensitive \
     --no-mixed --no-discordant \
     --phred33 -I 10 -X 700 -p 10 \
-    -x "/home/liusai/index/bowtie2/mouse/ucsc/mm39" \
+    -x "/home/liusai/index/bowtie2/mouse/ucsc/mm9" \
     -1 "$path2/${id}/${id}_filter_R1.fq.gz" \
     -2 "$path2/${id}/${id}_filter_R2.fq.gz" \
     -S "$path3/${id}/${id}_bowtie2.sam"
