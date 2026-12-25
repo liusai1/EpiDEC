@@ -2,7 +2,7 @@
 set -euo pipefail
 
 patha="/home/liusai/cut_tag/prj/syt_h3"
-pathr="/home/liusai/cut_tag/prj/syt_h3/result"
+pathr="/home/liusai/cut_tag/prj/syt_h3/result_mm9"
 
 path1="$patha"
 path2="$pathr/1filterdata"
